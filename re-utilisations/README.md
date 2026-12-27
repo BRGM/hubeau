@@ -80,3 +80,6 @@ Outil grand public qui affiche la dureté de l'eau distribuée dans une commune 
 * Résolution du code postal vers le code INSEE de la commune via [geo.api.gouv.fr](https://geo.api.gouv.fr).
 * Un tableau statique des 50 plus grandes villes complète l'outil pour les consultations sans saisie. Le jeu de données dérivé est publié sur [data.gouv.fr](https://www.data.gouv.fr/datasets/durete-de-leau-du-robinet-dans-les-50-plus-grandes-villes-francaises-th-en-degf) sous Licence Ouverte 2.0.
 * Réutilisation également référencée sur [data.gouv.fr](https://www.data.gouv.fr/reuses/durete-de-leau-du-robinet-par-commune-appliquee-au-soin-capillaire).
+
+## [Emergency Monitor](https://emergencymonitor.app/en/france/)
+Site web gratuit qui réunit sur une carte les informations publiques d'urgence, pays par pays. Pour la France, il affiche les hauteurs d'eau récentes issues de l'API [Hydrométrie](https://hubeau.eaufrance.fr/page/api-hydrometrie), avec la source et l'âge de la donnée. Sans compte. Ce n'est pas un service d'alerte officiel.
