@@ -80,3 +80,10 @@ Outil grand public qui affiche la dureté de l'eau distribuée dans une commune 
 * Résolution du code postal vers le code INSEE de la commune via [geo.api.gouv.fr](https://geo.api.gouv.fr).
 * Un tableau statique des 50 plus grandes villes complète l'outil pour les consultations sans saisie. Le jeu de données dérivé est publié sur [data.gouv.fr](https://www.data.gouv.fr/datasets/durete-de-leau-du-robinet-dans-les-50-plus-grandes-villes-francaises-th-en-degf) sous Licence Ouverte 2.0.
 * Réutilisation également référencée sur [data.gouv.fr](https://www.data.gouv.fr/reuses/durete-de-leau-du-robinet-par-commune-appliquee-au-soin-capillaire).
+
+## [Navigation Atlas, carte des rivières et canaux pour la plaisance](https://navigationatlas.com/fr/)
+Carte web gratuite des rivières et canaux, qui place les stations hydrométriques de Hub'Eau à côté des écluses et des ponts. Elle s'adresse aux plaisanciers qui préparent un trajet.
+* Les 3 949 stations de la carte viennent de l'API [Hydrométrie](https://hubeau.eaufrance.fr/page/api-hydrometrie). La liste a été copiée le 7 octobre 2026.
+* Quand on ouvre une station, le navigateur lit la dernière hauteur d'eau avec l'opération `observations_tr` (grandeur `H`). La carte affiche cette hauteur avec la date et l'heure de la mesure.
+* Exemple à ouvrir : [la Seine à Paris, station d'Austerlitz](https://navigationatlas.com/fr/?sel=gauges:F700000103&at=2.36551,48.84469,14).
+* Les écluses et les ponts viennent d'autres sources, citées sur la page [Data and sources](https://navigationatlas.com/data/) (en anglais). La carte informe, elle ne remplace pas les avis à la batellerie.
